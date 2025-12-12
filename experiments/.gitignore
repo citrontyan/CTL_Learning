@@ -1,0 +1,6 @@
+runs
+ckpt
+runs/*
+ckpt/*
+__pycache__
+*.pyc
